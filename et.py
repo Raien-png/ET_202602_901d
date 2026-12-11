@@ -119,9 +119,128 @@ def busqueda_precio(equipos,mantenimiento,p_min,p_max):
 
 
         
+def buscar_codigo(diccionario,codigo):
+    codigo=input("ingrese el codigo de equipo ")
+    print("desea actualizar otro precio (s/n)")
+    if codigo > 0 :
+        print("codigo invalido")
+    else:
+        print("codigo correcto")
+
+def actualizar_precio(mantenimiento,codigo,nuevo_precio):
+    nuevo_precio=buscar_codigo()
+    if nuevo_precio:
+        actualizar_precio 
+        return True
+    return False
+
+
+def tabla(codigo,area,nombre,clasificacion,requiere_calibracion,proveeedor,costo_revision,unidades_disponibles):
+    print("codigo es:" ,
+    "area es:", 
+    "nombre es:",
+    "clasificacion es:",
+    "requiere_calibracion es:",
+    "costo_revision es:",
+    "unidades_disponibles es:")
+
+    return True
+    
+
+
+def eliminar_equipo():
+    codigo=buscar_codigo()
+    if codigo > 0:
+     print("equipo eliminada")
+    else:
+
+     return True
+    return False
+
+
+
+ 
+ 
+
+if leer_opcion==6:
+    print("programa finalizado ")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+           
+
+
+        
         
 
         
+
 
 
 
